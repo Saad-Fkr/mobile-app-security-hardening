@@ -62,6 +62,4 @@ Je n’attribue pas de niveaux de gravité chiffrés dans ce document, car les r
 
 Ce projet m’a permis de suivre une démarche complète : développer une application, examiner ses échanges avec l’API, repérer des faiblesses dans le flux d’authentification, puis améliorer le stockage et la transmission du JWT ainsi que la gestion des sessions expirées. La prochaine étape est de valider ces changements par des tests côté client et côté serveur, puis de documenter leurs résultats.
 
-## Note avant publication
 
-Cette version ne contient pas de noms d’entreprise, de jetons, de mots de passe ni de données réelles. Avant de la publier, il faut aussi vérifier le contenu des autres fichiers et l’historique du dépôt afin de ne pas exposer des informations internes dans une ancienne version.
